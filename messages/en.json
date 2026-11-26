@@ -32,7 +32,9 @@
       "vision": "Akaya Labs takes on few projects and stays small on purpose. It looks for growth in the quality of the work, not its volume.",
       "mission": "How Akaya Labs works: a written scope, the agreed date, no unapproved invoices and a channel that stays open after launch.",
       "contact": "Write to Akaya Labs about a project, a collaboration or one of the products. You will hear back within 1–2 business days.",
-      "privacy": "What personal data the Akaya Labs site processes, for what purpose and on what legal basis, transfers abroad, cookies and your rights."
+      "privacy": "What personal data the Akaya Labs site processes, for what purpose and on what legal basis, transfers abroad, cookies and your rights.",
+      "terms": "Terms of service for Akaya Labs websites and apps: who the seller is, how paid web purchases work through Polar, and which law applies.",
+      "refund": "Akaya Labs refund policy: 14-day refunds on first payments, how to cancel a subscription, and how to request a refund."
     }
   },
   "hero": {
@@ -392,7 +394,9 @@
     "privacy": "Privacy",
     "est_line": "EST. MMXXVI · RIZE, TR",
     "hesaplyor_label": "hesaplyor.com: free calculators",
-    "hesaplyor_href": "https://hesaplyor.com/en"
+    "hesaplyor_href": "https://hesaplyor.com/en",
+    "terms": "Terms",
+    "refund": "Refunds"
   },
   "not_found": {
     "overline": "404",
@@ -436,5 +440,71 @@
       }
     },
     "change_consent": "Change my cookie choice"
+  },
+  "terms": {
+    "title": "Terms of service",
+    "updated": "Last updated: 26 November 2026",
+    "sections": {
+      "seller": {
+        "heading": "Who we are",
+        "body": "Akaya Labs is a one-person software studio run by Ahmet Karaca, an individual in Türkiye. Contact: info@akayalabs.com. These terms apply to the Akaya Labs website and to the apps and services sold or offered under the Akaya Labs name."
+      },
+      "use": {
+        "heading": "Using the products",
+        "body": "You may use our apps and sites for lawful purposes and in line with these terms. Do not try to break, copy or resell them, or to get around any limit or licence check. We may update or discontinue a product; we will not remove something you have already paid for within the period you paid for."
+      },
+      "payments": {
+        "heading": "Paid purchases on the web",
+        "body": "Paid purchases made on our websites go through Polar (polar.sh), which acts as the merchant of record. Polar is the seller of record: it takes the payment, handles taxes and issues the invoice. Your card details never reach us. You can manage or cancel a subscription in Polar's customer portal, using the link in your purchase email."
+      },
+      "stores": {
+        "heading": "App Store purchases",
+        "body": "Purchases of other Akaya Labs apps from the App Store or Mac App Store follow Apple's terms. Billing, subscription management and refunds for those purchases go through Apple, not through us."
+      },
+      "subscriptions": {
+        "heading": "Subscriptions and cancellation",
+        "body": "Subscriptions renew each billing period until you cancel. You can cancel at any time; access continues until the end of the period you have paid for, and no partial-period refunds are given after that. Refunds are covered in the refund policy."
+      },
+      "liability": {
+        "heading": "Liability",
+        "body": "To the extent the law allows, our products are provided as they are, without warranty, and Akaya Labs is not liable for indirect loss arising from using them. Rights that the law gives you and that cannot be waived are not affected."
+      },
+      "law": {
+        "heading": "Governing law",
+        "body": "These terms are governed by the laws of Türkiye. Disputes are handled by the competent courts in Türkiye, without affecting any mandatory consumer rights you have where you live."
+      },
+      "changes": {
+        "heading": "Changes",
+        "body": "If these terms change, the new version is published on this page with a new date."
+      }
+    },
+    "refund_link": "Read the refund policy"
+  },
+  "refund": {
+    "title": "Refund policy",
+    "updated": "Last updated: 26 November 2026",
+    "sections": {
+      "scope": {
+        "heading": "What this covers",
+        "body": "This policy covers paid purchases made on Akaya Labs websites, which are sold through Polar as merchant of record. Purchases from the App Store or Mac App Store follow Apple's terms and are refunded by Apple; ask Apple through reportaproblem.apple.com."
+      },
+      "first": {
+        "heading": "First payment",
+        "body": "If you are not happy, you get a full refund when you ask within 14 days of the first payment of a subscription."
+      },
+      "renewal": {
+        "heading": "Renewals",
+        "body": "A renewal can be refunded within 14 days of the charge if you did not use the plan in that billing period. A billing error or a duplicate charge is always refunded."
+      },
+      "cancel": {
+        "heading": "Cancelling",
+        "body": "You can cancel at any time in Polar's customer portal. Access continues until the end of the period you have paid for. After that, partial periods are not refunded."
+      },
+      "how": {
+        "heading": "How to ask",
+        "body": "Email info@akayalabs.com from the address you bought with, and include the order or invoice number. Approved refunds are issued through Polar to the original payment method."
+      }
+    },
+    "terms_link": "Terms of service"
   }
 }

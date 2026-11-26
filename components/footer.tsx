@@ -38,6 +38,8 @@ export function Footer() {
             <li><Link href="/about/mission" className="hover:text-sumi">{tn("dropdown.mission_label")}</Link></li>
             <li><Link href="/contact" className="hover:text-sumi">{tn("contact")}</Link></li>
             <li><Link href="/privacy" className="hover:text-sumi">{t("privacy")}</Link></li>
+            <li><Link href="/terms" className="hover:text-sumi">{t("terms")}</Link></li>
+            <li><Link href="/refund" className="hover:text-sumi">{t("refund")}</Link></li>
           </ul>
         </div>
 

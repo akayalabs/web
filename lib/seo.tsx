@@ -12,7 +12,7 @@ const ORG_ID = `${SITE_URL}/#organization`;
 const FOUNDER_ID = `${SITE_URL}/#founder`;
 const APPLE_DEVELOPER_URL = "https://apps.apple.com/us/developer/ahmet-karaca/id1880361062";
 
-export type PageKey = "products" | "about" | "vision" | "mission" | "contact" | "privacy";
+export type PageKey = "products" | "about" | "vision" | "mission" | "contact" | "privacy" | "terms" | "refund";
 
 export function localizedUrl(locale: string, pathname: string) {
   return `${SITE_URL}/${locale}${pathname === "/" ? "" : pathname}`;

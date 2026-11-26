@@ -32,7 +32,9 @@
       "vision": "Akaya Labs yılda az iş alır ve küçük kalmayı seçer. Büyüme, işin sayısında değil niteliğinde aranır.",
       "mission": "Akaya Labs'in çalışma sözü: yazılı kapsam, söz verilen tarih, onaysız fatura yok ve yayından sonra açık kalan bir kanal.",
       "contact": "Proje, iş birliği veya ürünlerle ilgili sorular için Akaya Labs'e yazın. Yanıt 1–2 iş günü içinde gelir.",
-      "privacy": "Akaya Labs sitesinde hangi kişisel verilerin hangi amaç ve hukuki sebeple işlendiği, yurt dışı aktarım, çerezler ve KVKK kapsamındaki haklarınız."
+      "privacy": "Akaya Labs sitesinde hangi kişisel verilerin hangi amaç ve hukuki sebeple işlendiği, yurt dışı aktarım, çerezler ve KVKK kapsamındaki haklarınız.",
+      "terms": "Akaya Labs web siteleri ve uygulamaları için kullanım koşulları: satıcı kim, web'deki ücretli satın alma Polar üzerinden nasıl işliyor, hangi hukuk geçerli.",
+      "refund": "Akaya Labs iade politikası: ilk ödemede 14 gün içinde iade, aboneliği iptal etme ve iade talebi."
     }
   },
   "hero": {
@@ -392,7 +394,9 @@
     "privacy": "Gizlilik",
     "est_line": "EST. MMXXVI · RİZE, TR",
     "hesaplyor_label": "hesaplyor.com: ücretsiz hesaplama araçları",
-    "hesaplyor_href": "https://hesaplyor.com"
+    "hesaplyor_href": "https://hesaplyor.com",
+    "terms": "Koşullar",
+    "refund": "İade"
   },
   "not_found": {
     "overline": "404",
@@ -436,5 +440,71 @@
       }
     },
     "change_consent": "Çerez tercihimi değiştir"
+  },
+  "terms": {
+    "title": "Kullanım koşulları",
+    "updated": "Son güncelleme: 26 Kasım 2026",
+    "sections": {
+      "seller": {
+        "heading": "Biz kimiz",
+        "body": "Akaya Labs, Türkiye'de bireysel olarak çalışan Ahmet Karaca'nın tek kişilik yazılım stüdyosudur. İletişim: info@akayalabs.com. Bu koşullar Akaya Labs web sitesi ile Akaya Labs adıyla sunulan ve satılan uygulama ve hizmetler için geçerlidir."
+      },
+      "use": {
+        "heading": "Ürünleri kullanma",
+        "body": "Uygulama ve sitelerimizi yasal amaçlarla ve bu koşullara uygun kullanabilirsiniz. Onları bozmaya, kopyalamaya, yeniden satmaya ya da bir sınırı veya lisans denetimini aşmaya çalışmayın. Bir ürünü güncelleyebilir ya da kaldırabiliriz; ancak ödediğiniz dönem boyunca zaten satın aldığınız şeyi elinizden almayız."
+      },
+      "payments": {
+        "heading": "Web'de ücretli satın alma",
+        "body": "Web sitelerimizde yapılan ücretli satın almalar, kayıtlı satıcı (merchant of record) olarak çalışan Polar (polar.sh) üzerinden yürür. Satıcı Polar'dır: ödemeyi o alır, vergileri o işler, faturayı o keser. Kart bilgileriniz bize ulaşmaz. Aboneliğinizi satın alma e-postasındaki bağlantıyla Polar'ın müşteri portalından yönetebilir ya da iptal edebilirsiniz."
+      },
+      "stores": {
+        "heading": "App Store satın almaları",
+        "body": "Diğer Akaya Labs uygulamalarının App Store veya Mac App Store'dan satın alınması Apple'ın koşullarına tabidir. Bu satın almaların faturalaması, abonelik yönetimi ve iadesi bizden değil Apple üzerinden yürür."
+      },
+      "subscriptions": {
+        "heading": "Abonelik ve iptal",
+        "body": "Abonelikler siz iptal edene kadar her dönem yenilenir. İstediğiniz zaman iptal edebilirsiniz; erişim ödediğiniz dönemin sonuna kadar sürer, o dönemden sonra kısmi dönem iadesi yapılmaz. İadeler iade politikasında anlatılıyor."
+      },
+      "liability": {
+        "heading": "Sorumluluk",
+        "body": "Hukukun izin verdiği ölçüde ürünlerimiz olduğu gibi, garanti verilmeden sunulur ve Akaya Labs kullanımdan doğan dolaylı zararlardan sorumlu değildir. Kanunun size tanıdığı ve vazgeçilemeyen haklar saklıdır."
+      },
+      "law": {
+        "heading": "Uygulanacak hukuk",
+        "body": "Bu koşullar Türkiye hukukuna tabidir. Uyuşmazlıklara Türkiye'deki yetkili mahkemeler bakar; bulunduğunuz yerdeki emredici tüketici haklarınız saklıdır."
+      },
+      "changes": {
+        "heading": "Değişiklikler",
+        "body": "Bu koşullar değişirse yeni sürüm yeni tarihiyle bu sayfada yayımlanır."
+      }
+    },
+    "refund_link": "İade politikasını oku"
+  },
+  "refund": {
+    "title": "İade politikası",
+    "updated": "Son güncelleme: 26 Kasım 2026",
+    "sections": {
+      "scope": {
+        "heading": "Kapsam",
+        "body": "Bu politika, Akaya Labs web sitelerinden yapılan ve Polar'ın kayıtlı satıcı olarak sattığı ücretli satın almaları kapsar. App Store veya Mac App Store satın almaları Apple'ın koşullarına tabidir ve iadesini Apple yapar; talebinizi reportaproblem.apple.com üzerinden Apple'a iletin."
+      },
+      "first": {
+        "heading": "İlk ödeme",
+        "body": "Memnun kalmazsanız, bir aboneliğin ilk ödemesinden sonraki 14 gün içinde istediğinizde tam iade alırsınız."
+      },
+      "renewal": {
+        "heading": "Yenilemeler",
+        "body": "Bir yenileme, tahsilattan sonraki 14 gün içinde ve o fatura döneminde planı kullanmadıysanız iade edilir. Faturalama hatası ya da mükerrer tahsilat her zaman iade edilir."
+      },
+      "cancel": {
+        "heading": "İptal",
+        "body": "İstediğiniz zaman Polar'ın müşteri portalından iptal edebilirsiniz. Erişim ödediğiniz dönemin sonuna kadar sürer. Sonrasında kısmi dönem iadesi yapılmaz."
+      },
+      "how": {
+        "heading": "Nasıl talep edilir",
+        "body": "Satın alırken kullandığınız adresten info@akayalabs.com adresine, sipariş ya da fatura numaranızla birlikte yazın. Onaylanan iadeler Polar üzerinden ilk ödeme yöntemine yapılır."
+      }
+    },
+    "terms_link": "Kullanım koşulları"
   }
 }
