@@ -34,7 +34,7 @@
       "contact": "Proje, iş birliği veya ürünlerle ilgili sorular için Akaya Labs'e yazın. Yanıt 1–2 iş günü içinde gelir.",
       "privacy": "Akaya Labs sitesinde hangi kişisel verilerin hangi amaç ve hukuki sebeple işlendiği, yurt dışı aktarım, çerezler ve KVKK kapsamındaki haklarınız.",
       "terms": "Akaya Labs web siteleri ve uygulamaları için kullanım koşulları: satıcı kim, web'deki ücretli satın alma Polar üzerinden nasıl işliyor, hangi hukuk geçerli.",
-      "refund": "Akaya Labs iade politikası: ilk ödemede 14 gün içinde iade, aboneliği iptal etme ve iade talebi."
+      "refund": "Akaya Labs iade politikası: 14 gün içinde cayma, aboneliği iptal etme ve iade talebi."
     }
   },
   "hero": {
@@ -463,7 +463,7 @@
       },
       "subscriptions": {
         "heading": "Abonelik ve iptal",
-        "body": "Abonelikler siz iptal edene kadar her dönem yenilenir. İstediğiniz zaman iptal edebilirsiniz; erişim ödediğiniz dönemin sonuna kadar sürer, o dönemden sonra kısmi dönem iadesi yapılmaz. İadeler iade politikasında anlatılıyor."
+        "body": "Abonelikler siz iptal edene kadar her dönem yenilenir. İstediğiniz zaman iptal edebilirsiniz; erişim ödediğiniz dönemin sonuna kadar sürer. Cayma ve iade iade politikasında anlatılıyor."
       },
       "liability": {
         "heading": "Sorumluluk",
@@ -489,22 +489,23 @@
         "body": "Bu politika, Akaya Labs web sitelerinden yapılan ve Polar'ın kayıtlı satıcı olarak sattığı ücretli satın almaları kapsar. App Store veya Mac App Store satın almaları Apple'ın koşullarına tabidir ve iadesini Apple yapar; talebinizi reportaproblem.apple.com üzerinden Apple'a iletin."
       },
       "first": {
-        "heading": "İlk ödeme",
-        "body": "Memnun kalmazsanız, bir aboneliğin ilk ödemesinden sonraki 14 gün içinde istediğinizde tam iade alırsınız."
+        "heading": "14 gün içinde cayma",
+        "body": "Satın almadan sonraki 14 gün içinde cayabilirsiniz. Coredence gibi kullanıma göre çalışan planlarda o ana kadar kullanılan hak düşülür, kalanı iade edilir; hiç kullanılmadıysa tamamı geri döner. Kullanım tahmin edilmez, ölçülür."
       },
       "renewal": {
-        "heading": "Yenilemeler",
-        "body": "Bir yenileme, tahsilattan sonraki 14 gün içinde ve o fatura döneminde planı kullanmadıysanız iade edilir. Faturalama hatası ya da mükerrer tahsilat her zaman iade edilir."
+        "heading": "Faturalama hataları",
+        "body": "Faturalama hatası ya da mükerrer tahsilat her zaman tam iade edilir."
       },
       "cancel": {
         "heading": "İptal",
-        "body": "İstediğiniz zaman Polar'ın müşteri portalından iptal edebilirsiniz. Erişim ödediğiniz dönemin sonuna kadar sürer. Sonrasında kısmi dönem iadesi yapılmaz."
+        "body": "İstediğiniz zaman Polar'ın müşteri portalından iptal edebilirsiniz; bağlantı satın alma e-postasında. İptal bir sonraki yenilemeyi durdurur, erişim ödenen dönemin sonuna kadar sürer. Ayrıldığınız ay için ayrıca bir şey yapmanız gerekmez."
       },
       "how": {
         "heading": "Nasıl talep edilir",
-        "body": "Satın alırken kullandığınız adresten info@akayalabs.com adresine, sipariş ya da fatura numaranızla birlikte yazın. Onaylanan iadeler Polar üzerinden ilk ödeme yöntemine yapılır."
+        "body": "info@akayalabs.com adresine (Coredence için support@coredence.com) sipariş ya da fatura numaranızla yazın. Onaylanan iadeler Polar üzerinden ilk ödeme yöntemine yapılır."
       }
     },
-    "terms_link": "Kullanım koşulları"
+    "terms_link": "Kullanım koşulları",
+    "coredence_link": "Coredence iade ayrıntıları"
   }
 }

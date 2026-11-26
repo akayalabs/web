@@ -34,7 +34,7 @@
       "contact": "Write to Akaya Labs about a project, a collaboration or one of the products. You will hear back within 1–2 business days.",
       "privacy": "What personal data the Akaya Labs site processes, for what purpose and on what legal basis, transfers abroad, cookies and your rights.",
       "terms": "Terms of service for Akaya Labs websites and apps: who the seller is, how paid web purchases work through Polar, and which law applies.",
-      "refund": "Akaya Labs refund policy: 14-day refunds on first payments, how to cancel a subscription, and how to request a refund."
+      "refund": "Akaya Labs refund policy: 14-day withdrawal, how to cancel a subscription, and how to request a refund."
     }
   },
   "hero": {
@@ -463,7 +463,7 @@
       },
       "subscriptions": {
         "heading": "Subscriptions and cancellation",
-        "body": "Subscriptions renew each billing period until you cancel. You can cancel at any time; access continues until the end of the period you have paid for, and no partial-period refunds are given after that. Refunds are covered in the refund policy."
+        "body": "Subscriptions renew each billing period until you cancel. You can cancel at any time; access continues until the end of the period you have paid for. Withdrawal and refunds are covered in the refund policy."
       },
       "liability": {
         "heading": "Liability",
@@ -489,22 +489,23 @@
         "body": "This policy covers paid purchases made on Akaya Labs websites, which are sold through Polar as merchant of record. Purchases from the App Store or Mac App Store follow Apple's terms and are refunded by Apple; ask Apple through reportaproblem.apple.com."
       },
       "first": {
-        "heading": "First payment",
-        "body": "If you are not happy, you get a full refund when you ask within 14 days of the first payment of a subscription."
+        "heading": "Withdrawal within 14 days",
+        "body": "You can withdraw within 14 days of buying. For usage-based plans such as Coredence, what you have used by then is deducted and the rest is refunded; if you have used nothing, all of it comes back. Usage is measured, not estimated."
       },
       "renewal": {
-        "heading": "Renewals",
-        "body": "A renewal can be refunded within 14 days of the charge if you did not use the plan in that billing period. A billing error or a duplicate charge is always refunded."
+        "heading": "Billing errors",
+        "body": "A billing error or a duplicate charge is always refunded in full."
       },
       "cancel": {
         "heading": "Cancelling",
-        "body": "You can cancel at any time in Polar's customer portal. Access continues until the end of the period you have paid for. After that, partial periods are not refunded."
+        "body": "You can cancel at any time in Polar's customer portal; the link is in your purchase email. Cancelling stops the next renewal and access continues to the end of the paid period. There is nothing else to do for the month you leave in."
       },
       "how": {
         "heading": "How to ask",
-        "body": "Email info@akayalabs.com from the address you bought with, and include the order or invoice number. Approved refunds are issued through Polar to the original payment method."
+        "body": "Email info@akayalabs.com (for Coredence, support@coredence.com) and include the order or invoice number. Approved refunds are issued through Polar to the original payment method."
       }
     },
-    "terms_link": "Terms of service"
+    "terms_link": "Terms of service",
+    "coredence_link": "Coredence refund details"
   }
 }

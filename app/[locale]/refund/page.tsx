@@ -18,12 +18,12 @@ export default async function RefundPage({ params }: { params: Promise<{ locale:
   return (
     <>
       <BreadcrumbSchema locale={locale} trail={[{ pathname: "/refund", titleKey: "refund.title" }]} />
-      <RefundBody />
+      <RefundBody locale={locale} />
     </>
   );
 }
 
-function RefundBody() {
+function RefundBody({ locale }: { locale: string }) {
   const t = useTranslations("refund");
   return (
     <SceneCurtain eager as="section" className="px-6 py-24 sm:px-10 sm:py-32 lg:px-16 xl:px-24">
@@ -41,6 +41,15 @@ function RefundBody() {
               <p className="mt-3 leading-relaxed text-sumi-soft">{t(`sections.${k}.body`)}</p>
             </section>
           ))}
+          <p>
+            {/* Coredence'in kendi iade ayrıntıları kendi sitesinde durur. */}
+            <a
+              href={locale === "tr" ? "https://coredence.com/tr/refund" : "https://coredence.com/refund"}
+              className="text-sumi underline underline-offset-4"
+            >
+              {t("coredence_link")}
+            </a>
+          </p>
           <p>
             <Link href="/terms" className="text-sumi underline underline-offset-4">
               {t("terms_link")}
