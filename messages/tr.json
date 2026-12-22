@@ -34,7 +34,9 @@
       "contact": "Proje, iş birliği veya ürünlerle ilgili sorular için Akaya Labs'e yazın. Yanıt 1–2 iş günü içinde gelir.",
       "privacy": "Akaya Labs sitesinde hangi kişisel verilerin hangi amaç ve hukuki sebeple işlendiği, yurt dışı aktarım, çerezler ve KVKK kapsamındaki haklarınız.",
       "terms": "Akaya Labs web siteleri ve uygulamaları için kullanım koşulları: satıcı kim, web'deki ücretli satın alma Polar üzerinden nasıl işliyor, hangi hukuk geçerli.",
-      "refund": "Akaya Labs iade politikası: 14 gün içinde cayma, aboneliği iptal etme ve iade talebi."
+      "refund": "Akaya Labs iade politikası: 14 gün içinde cayma, aboneliği iptal etme ve iade talebi.",
+      "hammersong_privacy": "Hammersong gizlilik politikası: hesap yok, ilerleme cihazınızda kalır, isteğe bağlı ödüllü reklamlar Google AdMob üzerinden gösterilir; reklam tercihinizi nasıl değiştireceğiniz.",
+      "hammersong_support": "Hammersong için yardım: Akaya Labs'e nasıl ulaşılır, ilerleme nerede saklanır, reklamlar nasıl çalışır, ses gelmiyorsa neye bakılır."
     }
   },
   "hero": {
@@ -507,5 +509,63 @@
     },
     "terms_link": "Kullanım koşulları",
     "coredence_link": "Coredence iade ayrıntıları"
+  },
+  "hammersong": {
+    "privacy": {
+      "title": "Hammersong gizlilik politikası",
+      "updated": "Son güncelleme: 22 Aralık 2026",
+      "sections": {
+        "who": {
+          "heading": "Biz kimiz",
+          "body": "Hammersong, Türkiye'de yerleşik gerçek kişi Ahmet Karaca'nın yürüttüğü tek kişilik yazılım stüdyosu Akaya Labs'in oyunudur. İletişim: info@akayalabs.com."
+        },
+        "stored": {
+          "heading": "Oyun neyi saklar",
+          "body": "Hammersong'da hesap ve giriş yoktur. Dövdüğünüz silahlar, altınınız, geliştirmeler ve ayarlar gibi ilerleme bilgileri yalnızca cihazınızda durur. Bize ulaşmaz; oyunu silerseniz onlar da silinir."
+        },
+        "ads": {
+          "heading": "Reklamlar",
+          "body": "Oyun, isteğe bağlı ödüllü reklamları Google AdMob üzerinden gösterir. Google, reklamı sunmak ve ölçmek için cihazınızdan reklam kimliği, IP adresi ve ondan türetilen yaklaşık konum, reklamla etkileşiminiz ve tanılama verileri gibi bilgiler toplayabilir. Google bu verileri kendi gizlilik politikasına göre işler: policies.google.com/privacy. Bu veriler bize gelmez."
+        },
+        "choices": {
+          "heading": "Seçenekleriniz",
+          "body": "iPhone ve iPad'de oyun, takipten önce izninizi ister; izin vermezseniz reklamlar reklam kimliğiyle kişiselleştirilmez. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklamlar yüklenmeden önce onayınız sorulur; kararınızı oyun içinde Ayarlar, Reklam tercihleri bölümünden istediğiniz zaman değiştirebilirsiniz. Reklam her zaman isteğe bağlıdır: izleyip izlememek sizin kararınızdır ve hiç izlemeseniz de oyun aynı çalışır."
+        },
+        "children": {
+          "heading": "Çocuklar",
+          "body": "Hammersong 13 yaşından küçük çocuklara yönelik değildir ve çocuklardan bilerek kişisel veri toplamayız."
+        },
+        "changes": {
+          "heading": "Değişiklikler",
+          "body": "Oyun veriyi farklı işlemeye başlarsa önce bu sayfa güncellenir ve yukarıdaki tarih değişir."
+        },
+        "contact": {
+          "heading": "İletişim",
+          "body": "Verilerinizle ilgili soru ve talepler için: info@akayalabs.com."
+        }
+      }
+    },
+    "support": {
+      "title": "Hammersong destek",
+      "updated": "Son güncelleme: 22 Aralık 2026",
+      "sections": {
+        "contact": {
+          "heading": "Bize yazın",
+          "body": "Ne olduğunu ve cihaz modelinizi info@akayalabs.com adresine yazın. Yanıt 1–2 iş günü içinde gelir."
+        },
+        "progress": {
+          "heading": "İlerlemem nerede?",
+          "body": "İlerleme yalnızca cihazınızda saklanır. Hesap olmadığı için oyunu silmek ya da cihaz yedeği olmadan yeni bir cihaza geçmek sizi baştan başlatır."
+        },
+        "ads": {
+          "heading": "Reklamlar",
+          "body": "Reklam yalnızca siz izlemeyi seçtiğinizde çıkar: bir çatlağı onarmak ya da kömürü doldurmak için. Teklif görünmüyorsa o an gösterilecek reklam yoktur. Bölgenizde geçerliyse reklam onayınızı Ayarlar, Reklam tercihleri bölümünden değiştirebilirsiniz."
+        },
+        "sound": {
+          "heading": "Ses yok mu?",
+          "body": "Cihazın sessiz modda olmadığını ve oyun içindeki Ayarlar'da sesin açık olduğunu kontrol edin."
+        }
+      }
+    }
   }
 }
