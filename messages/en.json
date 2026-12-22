@@ -529,7 +529,7 @@
         },
         "choices": {
           "heading": "Your choices",
-          "body": "On iPhone and iPad the game asks for permission before any tracking; if you decline, ads are not personalised with the advertising identifier. In the European Economic Area, the United Kingdom and Switzerland you are asked for consent before ads load, and you can change your answer at any time under Settings, Ad choices, inside the game. Ads are always optional: you choose whether to watch one, and the game plays the same if you never do."
+          "body": "On iPhone and iPad the game asks for permission before any tracking; if you decline, ads are not personalised with the advertising identifier. In the European Economic Area, the United Kingdom and Switzerland you are asked for consent before ads load, and you can change your answer at any time under Settings, Ad preferences, inside the game. Ads are always optional: you choose whether to watch one, and the game plays the same if you never do."
         },
         "children": {
           "heading": "Children",
@@ -559,7 +559,7 @@
         },
         "ads": {
           "heading": "Ads",
-          "body": "Ads appear only when you choose to watch one, to repair a crack or refill coal. If an offer does not appear, no ad was available at that moment. You can change your ad consent under Settings, Ad choices, where that option applies to your region."
+          "body": "Ads appear only when you choose to watch one, to repair a crack or refill coal. If an offer does not appear, no ad was available at that moment. You can change your ad consent under Settings, Ad preferences, where that option applies to your region."
         },
         "sound": {
           "heading": "No sound?",
