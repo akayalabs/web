@@ -4,7 +4,7 @@ import { AppInfoPage } from "@/components/app-info-page";
 
 const PATHNAME = "/hammersong/privacy";
 const NAMESPACE = "hammersong.privacy";
-const SECTIONS = ["who", "stored", "ads", "choices", "children", "changes", "contact"] as const;
+const SECTIONS = ["who", "stored", "analytics", "purchases", "ads", "choices", "children", "changes", "contact"] as const;
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;

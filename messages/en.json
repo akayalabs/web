@@ -513,7 +513,7 @@
   "hammersong": {
     "privacy": {
       "title": "Hammersong privacy policy",
-      "updated": "Last updated: 22 December 2026",
+      "updated": "Last updated: 23 December 2026",
       "sections": {
         "who": {
           "heading": "Who we are",
@@ -521,7 +521,15 @@
         },
         "stored": {
           "heading": "What the game keeps",
-          "body": "Hammersong has no accounts and no sign-in. Your progress, such as the weapons you forged, your gold, upgrades and settings, is stored only on your device. We do not receive it, and deleting the game deletes it."
+          "body": "Hammersong has no accounts and no sign-in. Your progress, such as the weapons you forged, your gold, upgrades and settings, is stored only on your device, and deleting the game deletes it."
+        },
+        "analytics": {
+          "heading": "Usage measurement",
+          "body": "To improve the game we collect usage information with Google Firebase Analytics: in-game events such as a round ending and its quality, an ad offer being shown and accepted, or a purchase being made, along with device model, operating system version, language and country-level region. This information is kept under a random identifier tied to the app's installation on that device; we do not know your name, your email address or who you are. The game also receives its difficulty and reward settings through Firebase. Google processes this data on our behalf: policies.google.com/privacy."
+        },
+        "purchases": {
+          "heading": "Purchases",
+          "body": "In-app purchases are made through the App Store or Google Play. We never receive your card or payment details; we only learn which product was bought so the game can deliver it to your device."
         },
         "ads": {
           "heading": "Ads",

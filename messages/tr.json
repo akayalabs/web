@@ -513,7 +513,7 @@
   "hammersong": {
     "privacy": {
       "title": "Hammersong gizlilik politikası",
-      "updated": "Son güncelleme: 22 Aralık 2026",
+      "updated": "Son güncelleme: 23 Aralık 2026",
       "sections": {
         "who": {
           "heading": "Biz kimiz",
@@ -521,7 +521,15 @@
         },
         "stored": {
           "heading": "Oyun neyi saklar",
-          "body": "Hammersong'da hesap ve giriş yoktur. Dövdüğünüz silahlar, altınınız, geliştirmeler ve ayarlar gibi ilerleme bilgileri yalnızca cihazınızda durur. Bize ulaşmaz; oyunu silerseniz onlar da silinir."
+          "body": "Hammersong'da hesap ve giriş yoktur. Dövdüğünüz silahlar, altınınız, geliştirmeler ve ayarlar gibi ilerleme bilgileri yalnızca cihazınızda durur; oyunu silerseniz onlar da silinir."
+        },
+        "analytics": {
+          "heading": "Kullanım ölçümü",
+          "body": "Oyunu geliştirmek için Google Firebase Analytics ile kullanım bilgisi toplarız: bir turun bitmesi ve kalitesi, bir reklam teklifinin gösterilmesi ve kabul edilmesi, bir satın almanın yapılması gibi oyun içi olaylar; ayrıca cihaz modeli, işletim sistemi sürümü, dil ve ülke düzeyinde bölge. Bu bilgiler uygulamanın o cihazdaki kurulumuna bağlı rastgele bir kimlikle tutulur; adınızı, e-posta adresinizi ya da kim olduğunuzu bilmeyiz. Oyun, zorluk ve ödül ayarlarını da Firebase üzerinden alır. Google bu verileri bizim adımıza işler: policies.google.com/privacy."
+        },
+        "purchases": {
+          "heading": "Satın almalar",
+          "body": "Oyun içi satın almalar App Store ya da Google Play üzerinden yapılır. Kart ve ödeme bilgileriniz bize gelmez; yalnızca hangi ürünün alındığını öğreniriz ve ürünü cihazınıza tanımlarız."
         },
         "ads": {
           "heading": "Reklamlar",
