@@ -35,6 +35,8 @@
       "privacy": "Akaya Labs sitesinde hangi kişisel verilerin hangi amaç ve hukuki sebeple işlendiği, yurt dışı aktarım, çerezler ve KVKK kapsamındaki haklarınız.",
       "terms": "Akaya Labs web siteleri ve uygulamaları için kullanım koşulları: satıcı kim, web'deki ücretli satın alma Polar üzerinden nasıl işliyor, hangi hukuk geçerli.",
       "refund": "Akaya Labs iade politikası: 14 gün içinde cayma, aboneliği iptal etme ve iade talebi.",
+      "fullastern_privacy": "Full Astern gizlilik politikası: hesap yok, ilerleme cihazınızda kalır, isteğe bağlı ödüllü reklamlar Google AdMob üzerinden gösterilir.",
+      "fullastern_support": "Full Astern destek: ilerleme, Kaptan paketi, reklamlar, ses ve hız sorunları için yanıtlar ve iletişim adresi.",
       "hammersong_privacy": "Hammersong gizlilik politikası: hesap yok, ilerleme cihazınızda kalır, isteğe bağlı ödüllü reklamlar Google AdMob üzerinden gösterilir; reklam tercihinizi nasıl değiştireceğiniz.",
       "hammersong_support": "Hammersong için yardım: Akaya Labs'e nasıl ulaşılır, ilerleme nerede saklanır, reklamlar nasıl çalışır, ses gelmiyorsa neye bakılır."
     }
@@ -572,6 +574,76 @@
         "sound": {
           "heading": "Ses yok mu?",
           "body": "Cihazın sessiz modda olmadığını ve oyun içindeki Ayarlar'da sesin açık olduğunu kontrol edin."
+        }
+      }
+    }
+  },
+  "fullastern": {
+    "privacy": {
+      "title": "Full Astern gizlilik politikası",
+      "updated": "Son güncelleme: 24 Aralık 2026",
+      "sections": {
+        "who": {
+          "heading": "Biz kimiz",
+          "body": "Full Astern, Türkiye'de yerleşik gerçek kişi Ahmet Karaca'nın yürüttüğü tek kişilik yazılım stüdyosu Akaya Labs'in oyunudur. İletişim: info@akayalabs.com."
+        },
+        "stored": {
+          "heading": "Oyun neyi saklar",
+          "body": "Full Astern'de hesap ve giriş yoktur. Paranız, seviyeniz, gemileriniz ve ayarlarınız yalnızca cihazınızda durur; oyunu silerseniz onlar da silinir."
+        },
+        "ads": {
+          "heading": "Reklamlar",
+          "body": "Oyun, isteğe bağlı ödüllü reklamları Google AdMob üzerinden gösterir. Google, reklamı sunmak ve ölçmek için cihaz bilgisi, IP adresi ve ondan türetilen yaklaşık konum, reklamla etkileşiminiz ve tanılama verileri gibi bilgiler toplayabilir. Oyun yalnızca kişiselleştirilmemiş reklam ister. Google bu verileri kendi gizlilik politikasına göre işler: policies.google.com/privacy. Bu veriler bize gelmez."
+        },
+        "purchases": {
+          "heading": "Satın almalar",
+          "body": "Oyun içi satın almalar App Store üzerinden yapılır; kart ve ödeme bilgileriniz bize gelmez. Satın alma kaydını, rastgele bir kullanıcı kimliğiyle RevenueCat bizim adımıza tutar: revenuecat.com/privacy."
+        },
+        "choices": {
+          "heading": "Seçenekleriniz",
+          "body": "Reklam her zaman isteğe bağlıdır; hiç izlemeseniz de oyunun bütün geçişleri açılır. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklam yüklenmeden önce onayınız sorulur; kararınızı oyun içinde Ayarlar, Reklam izinleri bölümünden değiştirebilirsiniz."
+        },
+        "children": {
+          "heading": "Çocuklar",
+          "body": "Full Astern 13 yaşından küçük çocuklara yönelik değildir ve çocuklardan bilerek kişisel veri toplamayız."
+        },
+        "changes": {
+          "heading": "Değişiklikler",
+          "body": "Oyun veriyi farklı işlemeye başlarsa önce bu sayfa güncellenir ve yukarıdaki tarih değişir."
+        },
+        "contact": {
+          "heading": "İletişim",
+          "body": "Verilerinizle ilgili soru ve talepler için: info@akayalabs.com."
+        }
+      }
+    },
+    "support": {
+      "title": "Full Astern destek",
+      "updated": "Son güncelleme: 24 Aralık 2026",
+      "sections": {
+        "contact": {
+          "heading": "Bize yazın",
+          "body": "Ne olduğunu ve cihaz modelinizi info@akayalabs.com adresine yazın. Yanıt 1–2 iş günü içinde gelir."
+        },
+        "progress": {
+          "heading": "İlerlemem nerede?",
+          "body": "İlerleme yalnızca cihazınızda saklanır. Hesap olmadığı için oyunu silmek ya da cihaz yedeği olmadan yeni bir cihaza geçmek sizi baştan başlatır."
+        },
+        "purchases": {
+          "heading": "Kaptan paketini aldım, yeni telefonda görünmüyor",
+          "body": "Aynı Apple hesabıyla giriş yapın, sonra oyunda Ayarlar, Kaptan paketi bölümünden Satın alımı geri yükle düğmesine basın."
+        },
+        "ads": {
+          "heading": "Reklamlar",
+          "body": "Reklam yalnızca siz istediğinizde çıkar: navlunu ikiye katlamak ya da kazadan sonra zararı sigortaya ödetmek için. Reklam açılamıyorsa o an gösterilecek reklam yoktur."
+        },
+        "speed": {
+          "heading": "Oyun ağır mı çalışıyor?",
+          "body": "Ayarlar bölümünde Görüntü seçeneğini Hafif yapın ve telefonun Düşük Güç Modu'nda olmadığını kontrol edin."
+        },
+        "sound": {
+          "heading": "Ses yok mu?",
+          "body": "Oyunun üst köşesindeki ses düğmesinin açık olduğunu ve telefonun sesini kontrol edin."
         }
       }
     }

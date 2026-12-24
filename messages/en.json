@@ -35,6 +35,8 @@
       "privacy": "What personal data the Akaya Labs site processes, for what purpose and on what legal basis, transfers abroad, cookies and your rights.",
       "terms": "Terms of service for Akaya Labs websites and apps: who the seller is, how paid web purchases work through Polar, and which law applies.",
       "refund": "Akaya Labs refund policy: 14-day withdrawal, how to cancel a subscription, and how to request a refund.",
+      "fullastern_privacy": "Full Astern privacy policy: no accounts, progress stays on your device, optional rewarded ads through Google AdMob.",
+      "fullastern_support": "Full Astern support: answers about progress, the Captain pack, ads, sound and speed, and how to reach us.",
       "hammersong_privacy": "Hammersong privacy policy: no accounts, progress stays on your device, optional rewarded ads through Google AdMob and how to change your ad choices.",
       "hammersong_support": "Help for Hammersong: how to reach Akaya Labs, where progress is saved, how ads work and what to check when there is no sound."
     }
@@ -572,6 +574,76 @@
         "sound": {
           "heading": "No sound?",
           "body": "Check that the device is not in silent mode and that sound is switched on under Settings inside the game."
+        }
+      }
+    }
+  },
+  "fullastern": {
+    "privacy": {
+      "title": "Full Astern privacy policy",
+      "updated": "Last updated: 24 December 2026",
+      "sections": {
+        "who": {
+          "heading": "Who we are",
+          "body": "Full Astern is a game by Akaya Labs, a one-person software studio run by Ahmet Karaca, an individual in Türkiye. Contact: info@akayalabs.com."
+        },
+        "stored": {
+          "heading": "What the game keeps",
+          "body": "Full Astern has no accounts and no sign-in. Your money, rank, ships and settings are stored only on your device, and deleting the game deletes them."
+        },
+        "ads": {
+          "heading": "Ads",
+          "body": "The game shows optional rewarded ads through Google AdMob. To deliver and measure ads, Google may collect device information, IP address and the approximate location derived from it, how you interact with ads, and diagnostic data. The game requests non-personalised ads only. Google handles this data under its own privacy policy at policies.google.com/privacy. We do not receive this data ourselves."
+        },
+        "purchases": {
+          "heading": "Purchases",
+          "body": "In-app purchases are made through the App Store, and we never receive your card or payment details. RevenueCat keeps the purchase record on our behalf under a random user identifier: revenuecat.com/privacy."
+        },
+        "choices": {
+          "heading": "Your choices",
+          "body": "Ads are always optional, and every passage in the game can be unlocked without watching one. In the European Economic Area, the United Kingdom and Switzerland you are asked for consent before ads load, and you can change your answer under Settings, Ad choices, inside the game."
+        },
+        "children": {
+          "heading": "Children",
+          "body": "Full Astern is not directed at children under 13, and we do not knowingly collect personal data from children."
+        },
+        "changes": {
+          "heading": "Changes",
+          "body": "If the game starts handling data differently, this page is updated first and the date above changes."
+        },
+        "contact": {
+          "heading": "Contact",
+          "body": "Questions or requests about your data: info@akayalabs.com."
+        }
+      }
+    },
+    "support": {
+      "title": "Full Astern support",
+      "updated": "Last updated: 24 December 2026",
+      "sections": {
+        "contact": {
+          "heading": "Get in touch",
+          "body": "Write to info@akayalabs.com with what happened and your device model. You will hear back within 1–2 business days."
+        },
+        "progress": {
+          "heading": "Where is my progress?",
+          "body": "Progress is saved on your device only. There are no accounts, so deleting the game or moving to a new device without a device backup starts you from the beginning."
+        },
+        "purchases": {
+          "heading": "I bought the Captain pack and it is missing on my new phone",
+          "body": "Sign in with the same Apple account, then open Settings, Captain pack in the game and tap Restore purchase."
+        },
+        "ads": {
+          "heading": "Ads",
+          "body": "Ads appear only when you ask for one, to double the freight or to have insurance cover a wreck. If an ad does not open, none was available at that moment."
+        },
+        "speed": {
+          "heading": "Is the game running slowly?",
+          "body": "Set Graphics to Light under Settings and check that the phone is not in Low Power Mode."
+        },
+        "sound": {
+          "heading": "No sound?",
+          "body": "Check that the sound button in the top corner of the game is on, and the volume of your phone."
         }
       }
     }
